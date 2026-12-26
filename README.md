@@ -41,7 +41,7 @@ Sign up at [nohead.io](https://nohead.io) and create a project, then make these 
 
 ## Push the schema
 
-Work in a clone of this repository, with Node 22.23.4 or newer and [pnpm](https://pnpm.io). [`nohead.schema.yaml`](nohead.schema.yaml) is the content model: people, categories, posts, projects and pages. Push it with the [Nohead CLI](https://github.com/nohead-io/nohead-cli), a dev dependency here (anywhere else, `npx nohead`). The CLI and the seed read the [setup key](#keys-and-tokens) from `NOHEAD_API_KEY` in your terminal:
+Work in a clone of this repository, with Node 22.23.4 or newer and [pnpm](https://pnpm.io) 10 or newer. [`nohead.schema.yaml`](nohead.schema.yaml) is the content model: people, categories, posts, projects and pages. Push it with the [Nohead CLI](https://github.com/nohead-io/nohead-cli), a dev dependency here (anywhere else, `npx nohead`). The CLI and the seed read the [setup key](#keys-and-tokens) from `NOHEAD_API_KEY` in your terminal:
 
 ```bash
 pnpm install
