@@ -90,10 +90,17 @@ a {
   color: inherit;
 }
 
-img {
+img,
+video {
   display: block;
   max-width: 100%;
   height: auto;
+}
+
+/* A tall video is narrowed by its width and height attributes, so its controls
+   fit on the screen. Browsers without typed attr() keep the 100% above. */
+video {
+  max-width: min(100%, 85svh * attr(width type(<number>), 16) / attr(height type(<number>), 9));
 }
 
 /* The page: a four-column grid whose guides run the full height, dashed
