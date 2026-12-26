@@ -15,18 +15,18 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "3.7.4",
-    "@nohead/astro": "0.3.0",
-    "@nohead/sdk": "0.25.0",
-    "astro": "^7.4.8",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "3.7.8",
+    "@nohead/astro": "0.5.0",
+    "@nohead/sdk": "0.30.0",
+    "astro": "^7.5.2",
     "yaml": "^2.9.1"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@types/node": "^26.6.6",
-    "nohead": "0.12.0",
-    "prettier": "^3.9.10",
+    "@types/node": "^26.6.12",
+    "nohead": "0.14.0",
+    "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2",
     "typescript": "~6.0.3"
   }
