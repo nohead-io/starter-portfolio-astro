@@ -35,7 +35,7 @@ Every step builds the same site; `git log --reverse` lists them.
 
 Sign up at [nohead.io](https://nohead.io) and create a project, then make these in its web app. You can change a key's scopes later, on the **API keys** page, but not **Published records only**, which is set when the key is created:
 
-- **A setup key**, from the **API keys** page, for you: it pushes the schema, seeds the demo content and creates the rebuild webhook. Give it `schema:read`, `schema:write`, `records:read`, `records:write`, `assets:write` and `webhooks:write`, with **Published records only** off. It can change your project, so keep it out of the site and the repository.
+- **A setup key**, from the **API keys** page, for you: it pushes the schema, seeds the demo content and creates the rebuild webhook. Give it `schema:read`, `schema:write`, `records:read`, `records:write`, `assets:read`, `assets:write` and `webhooks:write`, with **Published records only** off. It can change your project, so keep it out of the site and the repository.
 - **A site key**, from the **API keys** page, for builds: set it as `NOHEAD_API_KEY` wherever the site builds. Turn **Published records only** on and give it `records:read` and `assets:read`, plus `schema:read` for search: the build reads the posts' search index name. The site asks for published records only either way, so drafts never reach a build.
 - **A search token**, from the **Search tokens** page, optional, as `PUBLIC_NOHEAD_SEARCH_TOKEN`: it finds only published posts, and is public by design, since it goes in the page. Without it the site has no search, and its pages load no search code.
 
