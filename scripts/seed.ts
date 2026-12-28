@@ -6,7 +6,7 @@
 // and assets (records:read, records:write, assets:write):
 //
 //   pnpm nohead schema push --yes
-//   NOHEAD_API_KEY=... pnpm seed
+//   NOHEAD_SEED_KEY=... pnpm seed
 //
 // It creates what is missing and leaves records that already exist alone,
 // matched by slug, so running it again is safe and never overwrites edits.
@@ -16,8 +16,13 @@ import { basename, join } from "node:path"
 import { Nohead } from "@nohead/sdk"
 import { parse } from "yaml"
 
-// The SDK reads NOHEAD_API_KEY itself.
-const nohead = new Nohead()
+// A key of its own, never the site's: NOHEAD_API_KEY can't write.
+const apiKey = process.env.NOHEAD_SEED_KEY
+if (!apiKey)
+  throw new Error(
+    "NOHEAD_SEED_KEY isn't set: create the key described in the README, under “Add the demo content”."
+  )
+const nohead = new Nohead({ apiKey })
 const seed = join(import.meta.dirname, "..", "seed")
 
 /** A Markdown file's YAML front matter and its body. */
